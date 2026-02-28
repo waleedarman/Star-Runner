@@ -1,0 +1,49 @@
+{
+  "levels": [
+    {
+      "name": "Warm-Up",
+      "enemy": {
+        "radiusMin": 14,
+        "radiusMax": 20,
+        "vyMin": 70,
+        "vyMax": 120
+      },
+      "spawn": {
+        "intervalMin": 0.6,
+        "intervalMax": 1.3
+      },
+      "waves": 20,
+      "powerups": 2
+    },
+    {
+      "name": "Rush",
+      "enemy": {
+        "radiusMin": 13,
+        "radiusMax": 20,
+        "vyMin": 110,
+        "vyMax": 160
+      },
+      "spawn": {
+        "intervalMin": 0.45,
+        "intervalMax": 1.0
+      },
+      "waves": 26,
+      "powerups": 2
+    },
+    {
+      "name": "Pressure",
+      "enemy": {
+        "radiusMin": 12,
+        "radiusMax": 20,
+        "vyMin": 130,
+        "vyMax": 190
+      },
+      "spawn": {
+        "intervalMin": 0.38,
+        "intervalMax": 0.9
+      },
+      "waves": 30,
+      "powerups": 3
+    }
+  ]
+}

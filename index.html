@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Star Runner</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="./CSS/style.css">
+</head>
+<body>
+  <div class="hud" id="hud">
+    <span class="pill" id="score"><i class="bi bi-star-fill text-warning"></i> النتيجة: 0</span>
+    <span class="pill" id="lives"><i class="bi bi-heart-fill text-danger"></i> الأرواح: 3</span>
+    <span class="pill btn" id="pauseBtn" title="إيقاف/استئناف"><i class="bi bi-pause-fill"></i></span>
+    <span class="pill" id="level"><i class="bi bi-layer-forward text-info"></i> المستوى: 1</span>
+  </div>
+
+  <main class="frame">
+    <div class="stage">
+      <canvas id="game" width="900" height="520"></canvas>
+    </div>
+  </main>
+
+  <div class="overlay" id="startScreen">
+    <div class="start-card">
+      <h1><i class="bi bi-rocket-takeoff-fill text-primary"></i> عداء النجوم</h1>
+      <p>استخدم الأسهم للحركة والمسافة للإطلاق</p>
+      <button id="startBtn"><i class="bi bi-play-fill"></i> ابدأ اللعبة</button>
+    </div>
+  </div>
+
+  <div class="overlay" id="gameOverScreen" style="display:none;">
+    <div class="start-card">
+      <h1><i class="bi bi-emoji-dizzy text-danger"></i> انتهت اللعبة</h1>
+      <button id="retryBtn"><i class="bi bi-arrow-repeat"></i> حاول مرة أخرى</button>
+    </div>
+  </div>
+
+  <div class="overlay" id="winScreen" style="display:none;">
+    <div class="start-card">
+      <h1><i class="bi bi-trophy-fill text-warning"></i> تهانينا!</h1>
+      <p><i class="bi bi-emoji-smile text-success"></i> لقد فزت باللعبة 🎉</p>
+      <p id="finalHighScore"><i class="bi bi-star text-warning"></i> أعلى نتيجة: 0</p>
+      <button id="winBtn"><i class="bi bi-arrow-repeat"></i> العب مجدداً</button>
+    </div>
+  </div>
+
+  <script type="module" src="./JS/app.js"></script>
+</body>
+</html>
